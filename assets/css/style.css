@@ -1,0 +1,22 @@
+/* Simple responsive styles (Bootstrap-like minimal) */
+:root{--accent:#0b63c6;--muted:#666}
+body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#111;line-height:1.5}
+.container{max-width:1000px;margin:0 auto;padding:20px}
+.site-header{background:#f7f7f7;border-bottom:1px solid #e5e5e5;padding:10px 0}
+.site-header h1{margin:0;font-size:20px}
+.nav{margin-top:8px}
+.nav a{margin-right:12px;color:var(--muted);text-decoration:none}
+.hero{background:#fff;padding:30px 0}
+.hero-inner{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.hero-text{flex:1}
+.hero-image img{max-width:320px;width:100%;height:auto;border-radius:8px}
+.btn{display:inline-block;padding:10px 16px;background:var(--accent);color:#fff;text-decoration:none;border-radius:6px}
+.btn.outline{background:#fff;border:2px solid var(--accent);color:var(--accent)}
+.features{display:flex;gap:20px;padding:20px 0}
+.features article{flex:1;background:#fafafa;padding:16px;border-radius:8px}
+.site-footer{background:#f1f1f1;padding:12px 0;margin-top:30px;color:#333}
+.plans{list-style:none;padding:0}
+.plans li{padding:8px 0;border-bottom:1px solid #eee}
+.form label{display:block;margin:10px 0}
+.form input[type="text"], .form input[type="email"], .form input[type="tel"], .form textarea{width:100%;padding:8px;border:1px solid #ddd;border-radius:6px}
+@media(max-width:700px){.hero-inner{flex-direction:column}.hero-image img{max-width:100%}}
